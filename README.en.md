@@ -5,32 +5,27 @@
 </p>
 
 <a href="https://qscosmo.com">
-  <img src="./docs/assets/banner-en.jpg" alt="QSCOSMO — Next-Generation Smart Exam and Evaluation Platform" width="100%" />
+  <img src="./assets/qscosmo-hero-en.svg" alt="QSCOSMO — Animated Liquid Hologram Logo" width="100%" />
 </a>
 
 <br />
-<br />
-
-<img src="./docs/assets/logo.svg" alt="QSCOSMO Logo" width="76" height="76" />
-
-# QSCOSMO
 
 ### AI-Powered Smart Assessment, Survey, Optical Form (OMR), Live Quiz & Academic Community Ecosystem
 
 <p>
   <a href="https://qscosmo.com"><strong>🌐 Live Platform (qscosmo.com)</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://halilibrahimfidan.github.io/qscosmo/"><strong>✨ Showcase Landing Page</strong></a>
-  &nbsp;·&nbsp;
   <a href="https://qscosmo.com/guides"><strong>📚 Academic Guides</strong></a>
   &nbsp;·&nbsp;
   <a href="./ROADMAP.md"><strong>🗺️ Roadmap</strong></a>
   &nbsp;·&nbsp;
   <a href="./CHANGELOG.md"><strong>📜 Changelog</strong></a>
+  &nbsp;·&nbsp;
+  <a href="./SECURITY.md"><strong>🛡️ Security</strong></a>
 </p>
 
 <p>
-  <a href="https://qscosmo.com"><img src="https://img.shields.io/badge/Live-qscosmo.com-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Site" /></a>
+  <a href="https://qscosmo.com"><img src="https://img.shields.io/badge/Live-qscosmo.com-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Site" /></a>
   <img src="https://img.shields.io/badge/Web-v2.9.4-0EA5E9?style=for-the-badge" alt="Web Version" />
   <img src="https://img.shields.io/badge/Mobile-v1.0.8_(Android_%26_iOS)-10B981?style=for-the-badge&logo=expo&logoColor=white" alt="Mobile Version" />
   <img src="https://img.shields.io/badge/100%25_Ad--Free-Zero_Tracking-8B5CF6?style=for-the-badge" alt="100% Ad-Free" />
@@ -43,7 +38,7 @@
 ---
 
 > [!NOTE]
-> **About This Repository:** This repository is the official **public product showcase, high-level architecture overview, roadmap, and community feedback hub** for **QSCOSMO**. The web and mobile source code remains proprietary and closed-source. For bug reports, feature requests, or academic collaboration inquiries, please use the [Issues](https://github.com/HalilIbrahimFidan/qscosmo/issues) tab or visit [qscosmo.com/contact](https://qscosmo.com/contact).
+> **About This Repository:** This repository is the official **public product showcase, high-level architecture overview, roadmap, and community feedback hub** for **QSCOSMO**. The web and mobile source code remains proprietary and closed-source. Experience the live platform directly at [qscosmo.com](https://qscosmo.com); for bug reports, feature requests, or academic collaboration inquiries, use the [Issues](https://github.com/HalilIbrahimFidan/qscosmo/issues) tab or visit [qscosmo.com/contact](https://qscosmo.com/contact).
 
 ---
 
@@ -60,21 +55,21 @@ Within a single unified platform, it combines **multi-provider AI quiz & survey 
 <table>
   <tr>
     <td width="50%">
-      <img src="./docs/assets/screenshots/web-home-ai-studio.png" alt="QSCOSMO AI Creation Studio" />
+      <img src="./assets/screenshots/web-home-ai-studio.png" alt="QSCOSMO AI Creation Studio" />
       <p align="center"><strong>🤖 Minimalist AI Creation Studio (Home)</strong><br /><sub>5-step AI & manual exam/survey builder over a 60 FPS WebGL Liquid Hologram canvas</sub></p>
     </td>
     <td width="50%">
-      <img src="./docs/assets/screenshots/web-explore-hero.png" alt="QSCOSMO Discovery and Community Hub" />
+      <img src="./assets/screenshots/web-explore-hero.png" alt="QSCOSMO Discovery and Community Hub" />
       <p align="center"><strong>🧭 Explore & Community Ecosystem</strong><br /><sub>Unified hub for product overview, code/QR join, global catalog, and communities</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <img src="./docs/assets/screenshots/web-academic-guides.png" alt="QSCOSMO Academic Knowledge Base" />
+      <img src="./assets/screenshots/web-academic-guides.png" alt="QSCOSMO Academic Knowledge Base" />
       <p align="center"><strong>📚 Academic Knowledge Base (/guides)</strong><br /><sub>Methodological guides on Classical Test Theory (CTT), Cronbach's Alpha, Bloom's Taxonomy, OMR & APA 7</sub></p>
     </td>
     <td width="50%" align="center">
-      <img src="./docs/assets/screenshots/mobile-login.png" alt="QSCOSMO Mobile Application" width="215" />
+      <img src="./assets/screenshots/mobile-login.png" alt="QSCOSMO Mobile Application" width="215" />
       <p align="center"><strong>📱 QSCOSMO Mobile (Android & iOS)</strong><br /><sub>Lumina dark interface, Google SSO, hardware biometric quick login, and full web parity</sub></p>
     </td>
   </tr>
@@ -193,7 +188,6 @@ See [SECURITY.md](./SECURITY.md) and [qscosmo.com/privacy](https://qscosmo.com/p
 | Resource | Description |
 | :--- | :--- |
 | 🌐 **[qscosmo.com](https://qscosmo.com)** | Live Web & PWA platform |
-| ✨ **[Showcase Page (GitHub Pages)](https://halilibrahimfidan.github.io/qscosmo/)** | Interactive Lumina product showcase & press kit |
 | 📖 **[qscosmo.com/guides](https://qscosmo.com/guides)** | 9 academic guides covering CTT, Cronbach's Alpha, Bloom's Taxonomy & OMR |
 | 🗺️ **[ROADMAP.md](./ROADMAP.md)** | Completed milestones and upcoming product roadmap |
 | 📜 **[CHANGELOG.md](./CHANGELOG.md)** | Public release highlights across Web & Mobile |

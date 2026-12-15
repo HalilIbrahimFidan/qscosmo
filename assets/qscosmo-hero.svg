@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" fill="none" role="img" aria-label="QSCOSMO — Liquid Hologram Animated Logo">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="340" rx="16" />
+    </clipPath>
+
+    <!-- Deep Cosmic Backdrop (matches QSCOSMO LiquidHologramBackground) -->
+    <radialGradient id="cosmicBg" cx="75%" cy="18%" r="85%">
+      <stop offset="0%" stop-color="#0a1033" />
+      <stop offset="48%" stop-color="#050717" />
+      <stop offset="100%" stop-color="#020309" />
+    </radialGradient>
+
+    <!-- Site Chromatic Wave Gradients -->
+    <linearGradient id="cobaltGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0011ff" stop-opacity="0" />
+      <stop offset="30%" stop-color="#0b24ff" stop-opacity="0.82" />
+      <stop offset="55%" stop-color="#8800ff" stop-opacity="0.88" />
+      <stop offset="76%" stop-color="#ff0055" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="fireHighlight" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#ff1100" stop-opacity="0" />
+      <stop offset="35%" stop-color="#ff2a00" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.98" />
+      <stop offset="65%" stop-color="#00e5ff" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#001aff" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="magentaEdge" x1="0%" y1="20%" x2="100%" y2="80%">
+      <stop offset="0%" stop-color="#3a0ca3" stop-opacity="0" />
+      <stop offset="40%" stop-color="#7209b7" stop-opacity="0.82" />
+      <stop offset="52%" stop-color="#f72585" stop-opacity="0.95" />
+      <stop offset="60%" stop-color="#ffffff" stop-opacity="0.9" />
+      <stop offset="72%" stop-color="#4cc9f0" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Edge Vignette for Crisp Readability -->
+    <radialGradient id="centerVignette" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#040614" stop-opacity="0.62" />
+      <stop offset="52%" stop-color="#040614" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#020309" stop-opacity="0.72" />
+    </radialGradient>
+
+    <!-- Official QSCOSMO Lumina Planet Logo Gradients -->
+    <linearGradient id="qscGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#F43F5E" />
+    </linearGradient>
+
+    <radialGradient id="qscPlanet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="70%" stop-color="#0c071a" />
+      <stop offset="100%" stop-color="#020617" />
+    </radialGradient>
+
+    <radialGradient id="qscHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="wordmarkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="52%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#E879F9" />
+    </linearGradient>
+
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="22" />
+    </filter>
+
+    <filter id="sharpGlow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="4" />
+    </filter>
+
+    <filter id="logoBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <style>
+    .wave-1 {
+      transform-origin: 900px 68px;
+      animation: qscWaveFlow1 14s ease-in-out infinite alternate;
+    }
+    .wave-2 {
+      transform-origin: 900px 68px;
+      animation: qscWaveFlow2 18s ease-in-out infinite alternate-reverse;
+    }
+    .wave-3 {
+      transform-origin: 900px 68px;
+      animation: qscWaveFlow3 11s ease-in-out infinite alternate;
+    }
+    .logo-float {
+      animation: qscLogoFloat 6s ease-in-out infinite alternate;
+    }
+    .star-twinkle {
+      animation: qscTwinkle 4s ease-in-out infinite alternate;
+    }
+    @keyframes qscWaveFlow1 {
+      0%   { transform: translate(-24px, -10px) rotate(-2.5deg) scale(1.01); }
+      50%  { transform: translate(18px, 12px) rotate(1.8deg) scale(1.04); }
+      100% { transform: translate(-14px, 16px) rotate(-1.6deg) scale(1.02); }
+    }
+    @keyframes qscWaveFlow2 {
+      0%   { transform: translate(26px, -14px) rotate(2.2deg) scale(1.04); }
+      50%  { transform: translate(-20px, 8px) rotate(-2.2deg) scale(0.99); }
+      100% { transform: translate(14px, 14px) rotate(3.2deg) scale(1.05); }
+    }
+    @keyframes qscWaveFlow3 {
+      0%   { transform: translate(-16px, 10px) rotate(-1.5deg) scale(1.0); }
+      100% { transform: translate(24px, -12px) rotate(2.8deg) scale(1.07); }
+    }
+    @keyframes qscLogoFloat {
+      0%   { transform: translateY(-3px); }
+      100% { transform: translateY(4px); }
+    }
+    @keyframes qscTwinkle {
+      0%   { opacity: 0.35; }
+      100% { opacity: 0.95; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .wave-1, .wave-2, .wave-3, .logo-float, .star-twinkle {
+        animation: none;
+      }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Cosmic Background -->
+    <rect x="0" y="0" width="1200" height="340" fill="url(#cosmicBg)" />
+
+    <!-- Animated Chromatic Wave Layer 1 -->
+    <g class="wave-1" opacity="0.88">
+      <path d="M -120,40 Q 340,260 1320,320" stroke="url(#cobaltGrad)" stroke-width="115" filter="url(#softGlow)" stroke-linecap="round" />
+      <path d="M -100,48 Q 345,256 1320,312" stroke="url(#fireHighlight)" stroke-width="18" filter="url(#sharpGlow)" stroke-linecap="round" />
+      <path d="M -100,50 Q 347,257 1320,313" stroke="#ffffff" stroke-width="3.2" opacity="0.9" stroke-linecap="round" />
+
+      <path d="M 100,-55 Q 500,195 1340,245" stroke="url(#cobaltGrad)" stroke-width="92" filter="url(#softGlow)" stroke-linecap="round" />
+      <path d="M 115,-48 Q 508,190 1340,238" stroke="url(#magentaEdge)" stroke-width="24" filter="url(#sharpGlow)" stroke-linecap="round" />
+      <path d="M 118,-46 Q 510,191 1340,239" stroke="#ffffff" stroke-width="2.6" opacity="0.85" stroke-linecap="round" />
+    </g>
+
+    <!-- Animated Chromatic Wave Layer 2 -->
+    <g class="wave-2" opacity="0.82">
+      <path d="M 350,-65 Q 720,130 1340,145" stroke="url(#cobaltGrad)" stroke-width="86" filter="url(#softGlow)" stroke-linecap="round" />
+      <path d="M 362,-60 Q 724,128 1340,141" stroke="url(#fireHighlight)" stroke-width="16" filter="url(#sharpGlow)" stroke-linecap="round" />
+      <path d="M 366,-59 Q 726,129 1340,142" stroke="#ffffff" stroke-width="2.5" opacity="0.9" stroke-linecap="round" />
+
+      <path d="M -160,165 Q 250,335 1120,400" stroke="url(#magentaEdge)" stroke-width="82" filter="url(#softGlow)" stroke-linecap="round" />
+      <path d="M -145,172 Q 258,332 1120,394" stroke="url(#fireHighlight)" stroke-width="14" filter="url(#sharpGlow)" stroke-linecap="round" />
+    </g>
+
+    <!-- Animated Chromatic Wave Layer 3 -->
+    <g class="wave-3" opacity="0.85">
+      <path d="M 10,-25 Q 430,225 1290,282" stroke="url(#fireHighlight)" stroke-width="13" filter="url(#sharpGlow)" stroke-linecap="round" />
+      <path d="M 14,-24 Q 432,226 1290,283" stroke="#ffffff" stroke-width="2.2" opacity="0.82" stroke-linecap="round" />
+    </g>
+
+    <!-- Subtle Ambient Stars -->
+    <g class="star-twinkle">
+      <circle cx="156" cy="72" r="1.6" fill="#38BDF8" />
+      <circle cx="294" cy="258" r="1.3" fill="#E879F9" />
+      <circle cx="932" cy="64" r="1.8" fill="#93C5FD" />
+      <circle cx="1048" cy="242" r="1.4" fill="#38BDF8" />
+      <circle cx="786" cy="284" r="1.2" fill="#F43F5E" />
+    </g>
+
+    <!-- Soft Vignette Overlay so Logo & Wordmark Pop Cleanly -->
+    <rect x="0" y="0" width="1200" height="340" fill="url(#centerVignette)" />
+
+    <!-- Centered Official QSCOSMO Planet Logo & Clean Wordmark -->
+    <g class="logo-float">
+      <!-- Official QSCOSMO Lumina Planet (scaled to 124x124 centered at x=600, y=118) -->
+      <g transform="translate(538, 52) scale(1.24)">
+        <circle cx="50" cy="50" r="44" fill="url(#qscHalo)" />
+        <g transform="rotate(-25 50 50)">
+          <path d="M 12 50 A 40 14 0 0 1 88 50" stroke="url(#qscGlow)" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.45" />
+          <circle cx="50" cy="50" r="26" fill="url(#qscGlow)" opacity="0.26" filter="url(#logoBlur)" />
+          <circle cx="50" cy="50" r="24" fill="url(#qscPlanet)" stroke="url(#qscGlow)" stroke-width="3.2" />
+          <path d="M 88 50 A 40 14 0 0 1 12 50" stroke="url(#qscGlow)" stroke-width="4.5" stroke-linecap="round" fill="none" filter="url(#logoBlur)" />
+        </g>
+        <path d="M78 24C78 21.5 77 20.5 74.5 20.5C77 20.5 78 19.5 78 17C78 19.5 79 20.5 81.5 20.5C79 20.5 78 21.5 78 24Z" fill="#38BDF8" />
+        <path d="M22 76C22 74.5 21.5 74 19.5 74C21.5 74 22 73.5 22 72C22 73.5 22.5 74 24.5 74C22.5 74 22 74.5 22 76Z" fill="#F43F5E" />
+        <circle cx="28" cy="22" r="1.5" fill="#38BDF8" opacity="0.8" />
+        <circle cx="74" cy="78" r="1.5" fill="#F43F5E" opacity="0.8" />
+      </g>
+
+      <!-- Crisp Wordmark -->
+      <text x="600" y="230" text-anchor="middle" fill="url(#wordmarkGrad)" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="800" letter-spacing="7">QSCOSMO</text>
+      <text x="600" y="264" text-anchor="middle" fill="#CBD5E1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600" letter-spacing="3.5" opacity="0.9">ÖLÇME · DEĞERLENDİRME · TOPLULUK</text>
+      <text x="600" y="294" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="500" letter-spacing="1.2" opacity="0.88">qscosmo.com</text>
+    </g>
+
+    <!-- Subtle Hairline Glass Border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="15.25" stroke="rgba(255,255,255,0.12)" stroke-width="1.5" />
+  </g>
+</svg>

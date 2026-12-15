@@ -5,32 +5,27 @@
 </p>
 
 <a href="https://qscosmo.com">
-  <img src="./docs/assets/banner-tr.jpg" alt="QSCOSMO — Yeni Nesil Akıllı Sınav ve Değerlendirme Platformu" width="100%" />
+  <img src="./assets/qscosmo-hero.svg" alt="QSCOSMO — Animasyonlu Likit Hologram Logo" width="100%" />
 </a>
 
 <br />
-<br />
-
-<img src="./docs/assets/logo.svg" alt="QSCOSMO Logo" width="76" height="76" />
-
-# QSCOSMO
 
 ### Yapay Zekâ Destekli Akıllı Sınav, Anket, Optik Form (OMR), Canlı Yarışma & Akademik Topluluk Ekosistemi
 
 <p>
   <a href="https://qscosmo.com"><strong>🌐 Canlı Platform (qscosmo.com)</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://halilibrahimfidan.github.io/qscosmo/"><strong>✨ Tanıtım Sayfası</strong></a>
-  &nbsp;·&nbsp;
   <a href="https://qscosmo.com/guides"><strong>📚 Akademik Rehberler</strong></a>
   &nbsp;·&nbsp;
   <a href="./ROADMAP.md"><strong>🗺️ Yol Haritası</strong></a>
   &nbsp;·&nbsp;
   <a href="./CHANGELOG.md"><strong>📜 Sürüm Notları</strong></a>
+  &nbsp;·&nbsp;
+  <a href="./SECURITY.md"><strong>🛡️ Güvenlik</strong></a>
 </p>
 
 <p>
-  <a href="https://qscosmo.com"><img src="https://img.shields.io/badge/Canl%C4%B1-qscosmo.com-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Site" /></a>
+  <a href="https://qscosmo.com"><img src="https://img.shields.io/badge/Canl%C4%B1-qscosmo.com-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Site" /></a>
   <img src="https://img.shields.io/badge/Web-v2.9.4-0EA5E9?style=for-the-badge" alt="Web Version" />
   <img src="https://img.shields.io/badge/Mobil-v1.0.8_(Android_%26_iOS)-10B981?style=for-the-badge&logo=expo&logoColor=white" alt="Mobile Version" />
   <img src="https://img.shields.io/badge/Reklams%C4%B1z-%25100_%C3%9Ccretsiz-8B5CF6?style=for-the-badge" alt="100% Ad-Free" />
@@ -43,7 +38,7 @@
 ---
 
 > [!NOTE]
-> **Bu Depo Hakkında:** Bu depo, **QSCOSMO** platformunun resmi **kamuya açık ürün vitrini, mimari özeti, yol haritası ve geri bildirim/sorun takip merkezidir**. QSCOSMO web ve mobil uygulamalarının kaynak kodları ticari ve güvenlik gerekçeleriyle kapalı tutulmaktadır. Hata bildirimleri, özellik önerileri ve akademik iş birliği talepleri için [Issues](https://github.com/HalilIbrahimFidan/qscosmo/issues) sekmesini veya [qscosmo.com/contact](https://qscosmo.com/contact) sayfasını kullanabilirsiniz.
+> **Bu Depo Hakkında:** Bu depo, **QSCOSMO** platformunun resmi **kamuya açık ürün vitrini, mimari özeti, yol haritası ve geri bildirim/sorun takip merkezidir**. QSCOSMO web ve mobil uygulamalarının kaynak kodları ticari ve güvenlik gerekçeleriyle kapalı tutulmaktadır. Platformu canlı deneyimlemek için doğrudan [qscosmo.com](https://qscosmo.com) adresini ziyaret edebilir; hata bildirimi ve özellik önerileri için [Issues](https://github.com/HalilIbrahimFidan/qscosmo/issues) sekmesini veya [qscosmo.com/contact](https://qscosmo.com/contact) sayfasını kullanabilirsiniz.
 
 ---
 
@@ -60,21 +55,21 @@ Tek bir ekosistem altında; **yapay zekâ destekli sınav/anket üretimini**, **
 <table>
   <tr>
     <td width="50%">
-      <img src="./docs/assets/screenshots/web-home-ai-studio.png" alt="QSCOSMO Yapay Zekâ Üretim Stüdyosu" />
+      <img src="./assets/screenshots/web-home-ai-studio.png" alt="QSCOSMO Yapay Zekâ Üretim Stüdyosu" />
       <p align="center"><strong>🤖 Minimalist AI Stüdyosu (Ana Sayfa)</strong><br /><sub>60 FPS WebGL Likit Hologram üzerinde 5 adımlı yapay zekâ ve manuel sınav/anket oluşturucu</sub></p>
     </td>
     <td width="50%">
-      <img src="./docs/assets/screenshots/web-explore-hero.png" alt="QSCOSMO Keşfet ve Topluluk Vitrini" />
+      <img src="./assets/screenshots/web-explore-hero.png" alt="QSCOSMO Keşfet ve Topluluk Vitrini" />
       <p align="center"><strong>🧭 Keşfet & Topluluk Ekosistemi</strong><br /><sub>Tanıtım, kodla katılım, global sınav kataloğu ve topluluklara tek merkezden erişim</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <img src="./docs/assets/screenshots/web-academic-guides.png" alt="QSCOSMO Akademik Bilgi Bankası ve Rehberler" />
+      <img src="./assets/screenshots/web-academic-guides.png" alt="QSCOSMO Akademik Bilgi Bankası ve Rehberler" />
       <p align="center"><strong>📚 Akademik Bilgi Bankası (/guides)</strong><br /><sub>Klasik Test Teorisi (KTT), Cronbach Alfa, Bloom taksonomisi, OMR ve APA 7 metodoloji rehberleri</sub></p>
     </td>
     <td width="50%" align="center">
-      <img src="./docs/assets/screenshots/mobile-login.png" alt="QSCOSMO Mobil Uygulama Arayüzü" width="215" />
+      <img src="./assets/screenshots/mobile-login.png" alt="QSCOSMO Mobil Uygulama Arayüzü" width="215" />
       <p align="center"><strong>📱 QSCOSMO Mobil (Android & iOS)</strong><br /><sub>Lumina karanlık arayüz, Google SSO, biyometrik hızlı giriş ve tam web paritesi</sub></p>
     </td>
   </tr>
@@ -193,7 +188,6 @@ Ayrıntılar için [SECURITY.md](./SECURITY.md) dosyasına ve [qscosmo.com/priva
 | Kaynak | Açıklama |
 | :--- | :--- |
 | 🌐 **[qscosmo.com](https://qscosmo.com)** | Canlı web ve PWA platformu |
-| ✨ **[Tanıtım Sayfası (GitHub Pages)](https://halilibrahimfidan.github.io/qscosmo/)** | İnteraktif Lumina ürün vitrini ve basın kiti |
 | 📖 **[qscosmo.com/guides](https://qscosmo.com/guides)** | KTT, Cronbach Alfa, Bloom ve OMR üzerine 9 akademik rehber |
 | 🗺️ **[ROADMAP.md](./ROADMAP.md)** | Tamamlanan kilometre taşları ve gelecek sürüm hedefleri |
 | 📜 **[CHANGELOG.md](./CHANGELOG.md)** | Web ve mobil platform kamuya açık sürüm özeti |
