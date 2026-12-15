@@ -1,0 +1,67 @@
+name: "🐛 Hata Bildirimi / Bug Report"
+description: "QSCOSMO web veya mobil uygulamasında karşılaştığınız bir hatayı bildirin / Report a bug on web or mobile."
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Hata bildiriminiz için teşekkürler! Lütfen kişisel bilgilerinizi (şifre, e-posta, öğrenci numarası vb.) herkese açık bu forma eklemeyin.
+        *Thank you for reporting an issue! Please do not include private data (passwords, emails, student numbers) in public reports.*
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Platform"
+      options:
+        - "Web (Masaüstü / Desktop)"
+        - "Web / PWA (Mobil Tarayıcı)"
+        - "Mobil Uygulama — Android"
+        - "Mobil Uygulama — iOS"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: module
+    attributes:
+      label: "İlgili Modül / Module"
+      options:
+        - "AI Sınav / Anket Stüdyosu"
+        - "Sınav Editörü / KaTeX / Kod Blokları"
+        - "Sınav Çözme / Süre / CosmoGUARD"
+        - "PDF / LaTeX / Mobil OMR"
+        - "CosmoQuiz Live (Canlı Yarışma)"
+        - "Analitik / Raporlar / AI Pedagojik Analiz"
+        - "Topluluklar / Dosya Önizleme"
+        - "Hesap / Giriş / Veli Kaydı"
+        - "Diğer / Other"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "Hata Açıklaması / Bug Description"
+      description: "Ne olmasını bekliyordunuz ve gerçekte ne oldu?"
+      placeholder: "Adım adım neler yaşandığını kısaca açıklayın..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Tekrarlama Adımları / Steps to Reproduce"
+      placeholder: |
+        1. ... sayfasına gidin
+        2. ... düğmesine tıklayın
+        3. Gözlemlenen hata: ...
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: "Tarayıcı / Cihaz Bilgisi (Browser / Device)"
+      placeholder: "Örn: Chrome 131 / Windows 11 veya Android 15 / QSCOSMO v1.0.8"
+    validations:
+      required: false

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" width="512" height="512">
+    <defs>
+        <linearGradient id="qscosmo-lumina-512-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#38BDF8" />
+            <stop offset="50%" stop-color="#A855F7" />
+            <stop offset="100%" stop-color="#F43F5E" />
+        </linearGradient>
+        <radialGradient id="qscosmo-lumina-512-planet" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#1e1b4b" />
+            <stop offset="70%" stop-color="#0c071a" />
+            <stop offset="100%" stop-color="#020617" />
+        </radialGradient>
+        <filter id="qscosmo-lumina-512-blur" x="-25%" y="-25%" width="150%" height="150%">
+            <feGaussianBlur stdDeviation="2.5" result="blur" />
+            <feComposite in="SourceGraphic" in2="blur" operator="over" />
+        </filter>
+        <radialGradient id="qscosmo-lumina-512-halo" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#A855F7" stop-opacity="0.35" />
+            <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+        </radialGradient>
+    </defs>
+
+    <!-- Outer Atmospheric Halo -->
+    <circle cx="50" cy="50" r="44" fill="url(#qscosmo-lumina-512-halo)" />
+
+    <!-- Tilted Planetary System -->
+    <g transform="rotate(-25 50 50)">
+        <!-- Back of Orbit Ring -->
+        <path d="M 12 50 A 40 14 0 0 1 88 50" stroke="url(#qscosmo-lumina-512-glow)" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.45" />
+        
+        <!-- Planet Atmosphere Aura -->
+        <circle cx="50" cy="50" r="26" fill="url(#qscosmo-lumina-512-glow)" opacity="0.25" filter="url(#qscosmo-lumina-512-blur)" />
+        
+        <!-- Planet Core Body -->
+        <circle cx="50" cy="50" r="24" fill="url(#qscosmo-lumina-512-planet)" stroke="url(#qscosmo-lumina-512-glow)" stroke-width="3.2" />
+        
+        <!-- Front of Orbit Ring with Glow -->
+        <path d="M 88 50 A 40 14 0 0 1 12 50" stroke="url(#qscosmo-lumina-512-glow)" stroke-width="4.5" stroke-linecap="round" fill="none" filter="url(#qscosmo-lumina-512-blur)" />
+    </g>
+
+    <!-- Starlight Diamond Flares -->
+    <path d="M78 24C78 21.5 77 20.5 74.5 20.5C77 20.5 78 19.5 78 17C78 19.5 79 20.5 81.5 20.5C79 20.5 78 21.5 78 24Z" fill="#38BDF8" />
+    <path d="M22 76C22 74.5 21.5 74 19.5 74C21.5 74 22 73.5 22 72C22 73.5 22.5 74 24.5 74C22.5 74 22 74.5 22 76Z" fill="#F43F5E" />
+    <circle cx="28" cy="22" r="1.5" fill="#38BDF8" opacity="0.8" />
+    <circle cx="74" cy="78" r="1.5" fill="#F43F5E" opacity="0.8" />
+</svg>

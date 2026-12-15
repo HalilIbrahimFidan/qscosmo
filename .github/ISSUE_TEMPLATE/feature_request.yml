@@ -1,0 +1,41 @@
+name: "✨ Özellik Önerisi / Feature Request"
+description: "QSCOSMO için yeni bir özellik veya iyileştirme önerin / Suggest a new feature or improvement."
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Yeni fikirleriniz QSCOSMO yol haritasını doğrudan şekillendirir. Öneri açmadan önce [ROADMAP.md](https://github.com/HalilIbrahimFidan/qscosmo/blob/main/ROADMAP.md) dosyamıza göz atabilirsiniz.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: "İlgili Alan / Area"
+      options:
+        - "Yapay Zekâ & Soru Üretimi"
+        - "Soru Tipleri & Bilimsel Editör"
+        - "PDF / LaTeX / OMR Optik Okuyucu"
+        - "CosmoQuiz Live (Canlı Yarışma)"
+        - "Analitik & Psikometrik Raporlama"
+        - "Topluluklar & Sınıf Yönetimi"
+        - "Mobil Uygulama (Android / iOS)"
+        - "Diğer / Other"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Hangi İhtiyacı Çözüyor? / Problem or Use Case"
+      placeholder: "Eğitmen, öğrenci veya kurum olarak hangi iş akışını kolaylaştıracak?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Önerilen Çözüm / Proposed Solution"
+      placeholder: "Bu özelliğin nasıl çalışmasını hayal ediyorsunuz?"
+    validations:
+      required: true

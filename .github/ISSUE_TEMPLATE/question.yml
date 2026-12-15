@@ -1,0 +1,24 @@
+name: "💬 Soru & Geri Bildirim / Question & Feedback"
+description: "Genel sorular, akademik kullanım veya ürün geri bildirimi paylaşın / Ask a question or share feedback."
+title: "[Feedback]: "
+labels: ["question"]
+body:
+  - type: dropdown
+    id: topic
+    attributes:
+      label: "Konu / Topic"
+      options:
+        - "Genel Soru / General Question"
+        - "Akademik & Kurumsal Kullanım / Academic & Institutional"
+        - "Ürün Geri Bildirimi / Product Feedback"
+        - "Dokümantasyon & Rehber Önerisi / Guides Suggestion"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: "Mesajınız / Your Message"
+      placeholder: "Sorunuzu veya geri bildiriminizi buraya yazabilirsiniz..."
+    validations:
+      required: true

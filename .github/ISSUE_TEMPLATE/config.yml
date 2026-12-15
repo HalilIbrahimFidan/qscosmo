@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "🌐 Canlı Platform / Live Platform (qscosmo.com)"
+    url: https://qscosmo.com
+    about: "QSCOSMO web platformunu ücretsiz ve reklamsız deneyimleyin."
+  - name: "📚 Akademik Rehberler / Academic Guides"
+    url: https://qscosmo.com/guides
+    about: "KTT, Cronbach Alfa, Bloom taksonomisi, OMR ve sınav güvenliği rehberleri."
+  - name: "✉️ İletişim & Destek / Contact & Support"
+    url: https://qscosmo.com/contact
+    about: "Özel hesap, gizlilik (KVKK/GDPR) veya kurumsal talepleriniz için doğrudan ulaşın."
+  - name: "🛡️ Güvenlik Açığı Bildirimi / Security Policy"
+    url: https://qscosmo.com/privacy
+    about: "Güvenlik açıklarını herkese açık Issue yerine destek@qscosmo.com üzerinden bildirin."
